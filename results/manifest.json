@@ -1,0 +1,13 @@
+{
+  "results/bias_variance.csv": "2be0e74445263d3481d792b6bf3416d8c38c53a2d5d56b78b7576477cdb01118",
+  "results/example_predictions.csv": "610972d8e511358ecfbb88eede87b8caf0e8e93fdae75767b83967c765a1ef4c",
+  "results/invariance_checks.csv": "d7cf1b3998583d386ce23178853f0b3a867b9e8cf8908565a444d346a66a1e89",
+  "results/paired_differences.csv": "60abf414d6d44fbd76b651343820d43dfe69fe409e34ecbbf096f1b0e94874b0",
+  "results/shrinkage.csv": "78f48649406014b3d147a2727dba2ef6bb4a6e48e856bbc69498b2f6d45afbb2",
+  "results/summary.json": "e6d456352905716ce3c275e25f4217a8d4c0e5aa831a010e38d2ee731e457fa3",
+  "results/time_series_folds.csv": "3415e0758b02e96b3c395b828cc971eb84e147a47b46ef32d287dd53bb089301",
+  "results/time_series_summary.csv": "583c17733c0ba44324976895aad1585a3e251c15a89695815c80a17cec444c6d",
+  "figures/01_shrinkage.png": "9b0cf203fc75662eee481144c918d37dff5625551107d705ec85f5293b111f0f",
+  "figures/02_bias_variance.png": "c9bc0a0c2e038fe30ca1000052e63b1377dad76b00252f3de8dd5bd0c5d82d68",
+  "figures/03_time_series.png": "16a6479dda7d0c5f0880eb755a238b16c2ab98804675e6f3c768825cabb42dda"
+}
