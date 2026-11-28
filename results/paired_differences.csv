@@ -1,0 +1,3 @@
+beta,mean_leaked_minus_safe_mse,monte_carlo_standard_error,fraction_paths_leakage_has_lower_mse
+0.0,-0.010313973760622566,0.0007643201668705204,0.92
+0.7,1.7478580478540273,0.027526499074696942,0.0

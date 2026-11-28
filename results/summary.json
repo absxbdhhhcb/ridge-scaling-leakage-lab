@@ -1,0 +1,126 @@
+{
+  "config": {
+    "seed": 20261127,
+    "monte_carlo_repetitions": 10000,
+    "series_repetitions": 300,
+    "n": 480,
+    "change": 240,
+    "ar": 0.7,
+    "pre_change_innovation_sd": 1.0,
+    "post_change_innovation_sd": 4.0,
+    "target_noise_sd": 1.0,
+    "first_train": 160,
+    "block": 80,
+    "penalty": 50.0,
+    "betas": [
+      0.0,
+      0.7
+    ],
+    "scaler_ddof": 0,
+    "loss": "SSE + penalty * standardized_slope**2",
+    "date": "2026-11-27"
+  },
+  "fixed_design": {
+    "n": 25,
+    "beta": 0.7,
+    "intercept": 1.0,
+    "noise_sd": 2.0,
+    "lxx": 36.11111111111111,
+    "repetitions": 10000
+  },
+  "invariance": [
+    {
+      "check": "ridge_center_change",
+      "max_absolute_prediction_difference": 5.329070518200751e-15
+    },
+    {
+      "check": "ols_scale_change",
+      "max_absolute_prediction_difference": 9.769962616701378e-15
+    },
+    {
+      "check": "ridge_penalty_compensation",
+      "max_absolute_prediction_difference": 1.3322676295501878e-14
+    },
+    {
+      "check": "ridge_effective_raw_penalty",
+      "max_absolute_prediction_difference": 0.0
+    },
+    {
+      "check": "training_only_future_perturbation",
+      "max_absolute_prediction_difference": 0.0
+    },
+    {
+      "check": "leaked_future_perturbation",
+      "max_absolute_prediction_difference": 1.2624250850374272
+    }
+  ],
+  "time_series": [
+    {
+      "beta": 0.0,
+      "method": "Training_mean",
+      "mean_mse": 1.0049825284143437,
+      "monte_carlo_standard_error": 0.0045865287978901475
+    },
+    {
+      "beta": 0.0,
+      "method": "OLS",
+      "mean_mse": 1.0268267957359052,
+      "monte_carlo_standard_error": 0.004888827207899117
+    },
+    {
+      "beta": 0.0,
+      "method": "Ridge_train_only",
+      "mean_mse": 1.0201962559991444,
+      "monte_carlo_standard_error": 0.004771787583039965
+    },
+    {
+      "beta": 0.0,
+      "method": "Ridge_leaked",
+      "mean_mse": 1.0098822822385216,
+      "monte_carlo_standard_error": 0.004648319577783997
+    },
+    {
+      "beta": 0.7,
+      "method": "Training_mean",
+      "mean_mse": 12.878598878614763,
+      "monte_carlo_standard_error": 0.10374499629742368
+    },
+    {
+      "beta": 0.7,
+      "method": "OLS",
+      "mean_mse": 1.026826795735905,
+      "monte_carlo_standard_error": 0.004888827207899117
+    },
+    {
+      "beta": 0.7,
+      "method": "Ridge_train_only",
+      "mean_mse": 1.270891816323372,
+      "monte_carlo_standard_error": 0.0071543075454497266
+    },
+    {
+      "beta": 0.7,
+      "method": "Ridge_leaked",
+      "mean_mse": 3.0187498641773995,
+      "monte_carlo_standard_error": 0.030733148074249084
+    }
+  ],
+  "paired_differences": [
+    {
+      "beta": 0.0,
+      "mean_leaked_minus_safe_mse": -0.010313973760622566,
+      "monte_carlo_standard_error": 0.0007643201668705204,
+      "fraction_paths_leakage_has_lower_mse": 0.92
+    },
+    {
+      "beta": 0.7,
+      "mean_leaked_minus_safe_mse": 1.7478580478540273,
+      "monte_carlo_standard_error": 0.027526499074696942,
+      "fraction_paths_leakage_has_lower_mse": 0.0
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "matplotlib": "3.9.4"
+  }
+}

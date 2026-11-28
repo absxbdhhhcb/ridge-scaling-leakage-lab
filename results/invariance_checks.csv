@@ -1,0 +1,7 @@
+check,max_absolute_prediction_difference
+ridge_center_change,5.329070518200751e-15
+ols_scale_change,9.769962616701378e-15
+ridge_penalty_compensation,1.3322676295501878e-14
+ridge_effective_raw_penalty,0.0
+training_only_future_perturbation,0.0
+leaked_future_perturbation,1.2624250850374272
