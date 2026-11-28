@@ -33,6 +33,7 @@
 | 查看研究设计、实际结果和局限 | [RESEARCH_REPORT.md](RESEARCH_REPORT.md) |
 | 记录自己的预测和扩展 | [MY_RESEARCH_NOTES.md](MY_RESEARCH_NOTES.md) |
 | 首次发布到 GitHub | [PUBLISH.md](PUBLISH.md) |
+| 学会浏览、编辑、提交与查看历史 | [GitHub 入门指南](GITHUB_GUIDE.md) |
 
 ## 在本地复现
 
